@@ -1,7 +1,7 @@
 # Beginner guide: your own server with a free dashboard
 
 What you get at the end: your own server on the internet, a dashboard in your browser (Coolify) where you put your
-app online with a few clicks, add a database, and install apps like n8n or WordPress with one click.
+app online with a few clicks, add a database, and install apps like n8n or Uptime Kuma with one click.
 
 Time: about 20 minutes. Cost: from about $6.41 a month (Hetzner bills €5.99 in euros, plus VAT in Europe), paid by the hour, cancel any time.
 
@@ -25,7 +25,10 @@ Inside your project click **Add server** (or **Create server**) and choose:
 | Image | **Ubuntu 24.04** | the system Coolify is tested on |
 | Type | **Shared vCPU, Cost-optimized, CX23** (2 CPU, 4 GB) | Coolify needs at least 2 CPU and 2 GB memory |
 | SSH key | **skip it** for now | then Hetzner emails you a password |
-| Backups | turn it **on** (small extra cost) | if something breaks, you can go back |
+| Backups | turn it **on** (+20% of the server price) | if something breaks, you can go back |
+
+**CX23 says "not available"?** Hetzner's cheapest servers sell out from time to time. Try another location, try again
+later, or use netcup instead (VPS 500, Ubuntu 24.04): every step from Step 3 on is the same.
 
 Click **Create & Buy now**. After about a minute you see your server and its **IP address** (four numbers like
 `49.12.34.56`). Copy it.
