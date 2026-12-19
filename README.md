@@ -32,7 +32,7 @@ All of these are **one click** in Coolify, the free dashboard we install in the 
 | # | Where | Cheapest useful plan | Pick it if |
 |---|---|---|---|
 | 1 | [Hetzner](https://www.hetzner.com/cloud/cost-optimized/) | 2 CPU, 4 GB memory, 40 GB disk: **$6.41/month** | you want the most for the least, and can cancel any time (paid by the hour) |
-| 2 | [netcup](https://www.netcup.com/en/server/vps) | 2 CPU, 4 GB memory, 64 GB disk: **$8.55/month** | you want more disk space and are fine with a 12-month contract |
+| 2 | [netcup](https://www.netcup.com/en/server/vps) | 2 CPU, 4 GB memory, 64 GB disk: **$7.43/month** on a yearly plan ($8.55 month to month) | you want more disk space for the money |
 | 3 | [Cloudflare Workers](https://developers.cloudflare.com/workers/platform/pricing/) | **free** to start, **$5/month** when you grow | your app is a Next.js app and you want no server at all |
 | 4 | [Railway](https://railway.com/pricing) | **$5/month** (includes $5 of use) | you want to connect your code and press deploy, database included |
 | 5 | [Fly.io](https://docs.fly.io/about/pricing) | small app $3.69 + database $4 = **$7.69/month** | you want a managed app and database for under $8 |
