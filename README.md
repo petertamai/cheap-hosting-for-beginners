@@ -1,15 +1,16 @@
-# Put your app online from €6 a month
+# Put your app online from $7 a month
 
 You built a website or an app (maybe with ChatGPT, Claude or Lovable). Now it needs a home on the internet:
 a computer that is always on, so your app works even when your laptop is closed. That is called **hosting**.
 
 This page shows 5 cheap places to put it and a beginner guide, one step at a time. No experience needed.
 
-Made for the video "Six euros a month for your own computer online".
+Made for the video "Under seven dollars a month for your own computer online".
 
 Prices checked on 19 December 2026 on each company's own pricing page. Prices change, so check the link before you buy.
+Hetzner and netcup charge in euros. Dollar prices here are converted at the European Central Bank rate of 18 December 2026 (€1 = $1.0704), without VAT.
 
-## What you can run on a €6 server
+## What you can run on a $7 server
 
 One small server can run all of these at the same time:
 
@@ -30,8 +31,8 @@ All of these are **one click** in Coolify, the free dashboard we install in the 
 
 | # | Where | Cheapest useful plan | Pick it if |
 |---|---|---|---|
-| 1 | [Hetzner](https://www.hetzner.com/cloud/cost-optimized/) | 2 CPU, 4 GB memory, 40 GB disk: **€5.99/month** + VAT | you want the most for the least, and can cancel any time (paid by the hour) |
-| 2 | [netcup](https://www.netcup.com/en/server/vps) | 2 CPU, 4 GB memory, 64 GB disk: **€9.50/month** incl. VAT | you want more disk space and are fine with a 12-month contract |
+| 1 | [Hetzner](https://www.hetzner.com/cloud/cost-optimized/) | 2 CPU, 4 GB memory, 40 GB disk: **$6.41/month** | you want the most for the least, and can cancel any time (paid by the hour) |
+| 2 | [netcup](https://www.netcup.com/en/server/vps) | 2 CPU, 4 GB memory, 64 GB disk: **$8.55/month** | you want more disk space and are fine with a 12-month contract |
 | 3 | [Cloudflare Workers](https://developers.cloudflare.com/workers/platform/pricing/) | **free** to start, **$5/month** when you grow | your app is a Next.js app and you want no server at all |
 | 4 | [Railway](https://railway.com/pricing) | **$5/month** (includes $5 of use) | you want to connect your code and press deploy, database included |
 | 5 | [Fly.io](https://docs.fly.io/about/pricing) | small app $3.69 + database $4 = **$7.69/month** | you want a managed app and database for under $8 |

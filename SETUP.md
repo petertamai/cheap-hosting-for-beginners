@@ -3,7 +3,7 @@
 What you get at the end: your own server on the internet, a dashboard in your browser (Coolify) where you put your
 app online with a few clicks, add a database, and install apps like n8n or WordPress with one click.
 
-Time: about 20 minutes. Cost: from €5.99 a month + VAT, paid by the hour, cancel any time.
+Time: about 20 minutes. Cost: from about $6.41 a month (Hetzner bills €5.99 in euros, plus VAT in Europe), paid by the hour, cancel any time.
 
 You type exactly **two commands** in the whole guide. Everything else is clicking.
 
